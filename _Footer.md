@@ -1,0 +1,1 @@
+© 2017 glowing pad Terms Of Service PrivacyPolicy Protected by GitHub
