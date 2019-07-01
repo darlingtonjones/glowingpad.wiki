@@ -1,1 +1,1 @@
-© 2017 glowing pad Terms Of Service PrivacyPolicy Protected by GitHub
+© 2007 glowing pad Terms Of Service PrivacyPolicy Protected by GitHub
